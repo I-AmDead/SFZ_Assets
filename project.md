@@ -1,5 +1,3 @@
-SFZ Project Episode Zero DELUXE REMAKE {.text-center}
-
 <p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/sfz_logo.png" alt="Обложка SFZ Project Episode Zero" style="width: 100%; max-width: 760px;"></p>
 
 ::: buttons
