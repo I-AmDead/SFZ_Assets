@@ -1,6 +1,4 @@
-# SFZ Project: Episode Zero {.text-center}
-
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/sfz_logo.png" alt="РћР±РєР»Р°РґРёРЅРєР° SFZ Project Episode Zero" style="width: 100%; max-width: 760px;"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/sfz_logo.png" alt="Обкладинка SFZ Project Episode Zero" style="width: 100%; max-width: 760px;"></p>
 
 ::: buttons
 [Discord](https://discord.gg/gJsqHKKSnQ)
@@ -9,45 +7,60 @@
 
 ---
 
-<span style="color: #f0a25b;">**РљРѕРјР°РЅРґР°**</span> В· SFZ team  
-<span style="color: #f0a25b;">**Р”Р°С‚Р° РІРёС…РѕРґСѓ**</span> В· 15 С‚СЂР°РІРЅСЏ 2025 СЂРѕРєСѓ
+<span style="color: #f0a25b;">**Команда**</span> · SFZ team  
+<span style="color: #f0a25b;">**Дата виходу**</span> · 15 травня 2025 року
 
-**Episode Zero DELUXE REMAKE** вЂ” РїРµСЂРµРѕСЃРјРёСЃР»РµРЅРЅСЏ Episode Zero Р· РѕРЅРѕРІР»РµРЅРёРјРё СЃСЋР¶РµС‚РѕРј, С–РіСЂРѕРІРёРј РїСЂРѕС†РµСЃРѕРј С– РіСЂР°С„С–РєРѕСЋ.
+**Episode Zero DELUXE REMAKE** — переосмислення Episode Zero з оновленим сюжетом, ігровими механіками та графічною складовою.
+
+> [!NOTE]
+> Мод локалізовано трьома мовами: English, Українська, Русский
 
 <details>
-<summary>РћСЃРЅРѕРІРЅС– Р·РјС–РЅРё</summary>
+<summary>Основні зміни</summary>
 
-- РћСЃРЅРѕРІРЅСѓ СЃСЋР¶РµС‚РЅСѓ Р»С–РЅС–СЋ РїРѕРІРЅС–СЃС‚СЋ РїРµСЂРµРѕСЃРјРёСЃР»РµРЅРѕ.
-- Р›РѕРєР°С†С–СЋ В«РљРѕСЂРґРѕРЅВ» РїРµСЂРµСЂРѕР±Р»РµРЅРѕ Р№ РЅР°РїРѕРІРЅРµРЅРѕ РґРѕРґР°С‚РєРѕРІРёРј РІРјС–СЃС‚РѕРј.
-- РћРЅРѕРІР»РµРЅРѕ С–РіСЂРѕРІС– РјРµС…Р°РЅС–РєРё С‚Р° РіСЂР°С„С–РєСѓ.
-- Р›РѕРєР°Р»С–Р·Р°С†С–СЏ РґРѕСЃС‚СѓРїРЅР° С‚СЂСЊРѕРјР° РјРѕРІР°РјРё: Р°РЅРіР»С–Р№СЃСЊРєРѕСЋ, СѓРєСЂР°С—РЅСЃСЊРєРѕСЋ С‚Р° СЂРѕСЃС–Р№СЃСЊРєРѕСЋ.
-- РўСЂРѕС…Рё С‚СЂРѕР»С–РЅРіСѓ (С‰Рѕ Р± С†Рµ РЅРµ РѕР·РЅР°С‡Р°Р»Рѕ).
+- Повністю переосмислена основна сюжетна лінія
+- Перероблена локація «Кордон», наповнена додатковим контентом
+- Оновлені ігрові механіки та графічна складова
+- Невелика порція тролінгу (що б це не означало)
 
 </details>
 
 <details>
-<summary>РџРѕСЂР°РґРё С‰РѕРґРѕ РїСЂРѕС…РѕРґР¶РµРЅРЅСЏ</summary>
+<summary>Поради щодо проходження</summary>
 
-- РћРіР»СЏРґР°Р№С‚Рµ РєРѕР¶РµРЅ Р·Р°РєСѓС‚РѕРє вЂ” Р»РѕРєР°С†С–СЏ РїРѕРІРЅР° С‚Р°С”РјРЅРёС†СЊ.
-- Р’РёРєРѕРЅР°Р№С‚Рµ РІСЃС– РґРѕСЃСЏРіРЅРµРЅРЅСЏ, С‰РѕР± РІС–РґРєСЂРёС‚Рё СЂРѕР·С€РёСЂРµРЅСѓ РєС–РЅС†С–РІРєСѓ.
-- РџСЂРѕС‡РёС‚Р°РЅС– Р·Р°РїРёСЃРєРё РјРѕР¶РЅР° РЅРµ Р·Р±РµСЂС–РіР°С‚Рё вЂ” Р·РІС–Р»СЊРЅСЏР№С‚Рµ РјС–СЃС†Рµ РІ С–РЅРІРµРЅС‚Р°СЂС–.
-- РЇРєС‰Рѕ РЅРµ Р·РЅР°С”С‚Рµ, РєСѓРґРё Р№С‚Рё, РїРµСЂРµС‡РёС‚Р°Р№С‚Рµ РЅРѕС‚Р°С‚РєРё РІ РљРџРљ Р°Р±Рѕ РїРµСЂРµРІС–СЂС‚Рµ РїРѕР·РЅР°С‡РєРё РЅР° РјР°РїС–.
-
-</details>
-
-<details>
-<summary>Р’СЃС‚Р°РЅРѕРІР»РµРЅРЅСЏ С‚Р° Р·Р°РїСѓСЃРє</summary>
-
-1. Р’С–РґРєСЂРёР№С‚Рµ **SFZ Project** РІ OGSR Store С– РЅР°С‚РёСЃРЅС–С‚СЊ **Р—Р°РІР°РЅС‚Р°Р¶РёС‚Рё**.
-2. Р”Р»СЏ РЅРѕРІРѕРіРѕ РІСЃС‚Р°РЅРѕРІР»РµРЅРЅСЏ РІРёР±РµСЂС–С‚СЊ РѕРєСЂРµРјСѓ С‚РµРєСѓ.
-3. РџС–СЃР»СЏ Р·Р°РІРµСЂС€РµРЅРЅСЏ Р·Р°РІР°РЅС‚Р°Р¶РµРЅРЅСЏ РЅР°С‚РёСЃРЅС–С‚СЊ **Р“СЂР°С‚Рё**.
+- Оглядайте кожен закуток — локація сповнена секретів
+- Виконайте всі досягнення, щоб відкрити розширену кінцівку
+- Немає потреби зберігати прочитані записки — звільняйте місце в інвентарі
+- Якщо не знаєте, куди йти та що робити, перечитайте нотатки в КПК або перегляньте позначки на мапі
 
 </details>
 
 <details>
-<summary>РЎРєСЂС–РЅС€РѕС‚Рё</summary>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/ss_sanya_2025-05-01_12-25-05-(l01_escape).png" width="100%" style="max-width: 760px;"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/ss_sanya_2025-05-01_12-28-42-(l01_escape).png" width="100%" style="max-width: 760px;"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/ss_sanya_2025-04-29_13-42-43-(l01_escape).png" width="100%" style="max-width: 760px;"></p>
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/ss_sanya_2025-04-07_18-27-57-(l01_escape).png" width="100%" style="max-width: 760px;"></p>
+<summary>Встановлення та запуск</summary>
+
+1. В OGSR Store відкрийте карточку **SFZ Project E0 Deluxe Remake** та натисніть **Завантажити**.
+2. Виберіть окрему папку для нового встановлення.
+3. Після завершення завантаження натисніть **Грати**.
+
+</details>
+
+<details>
+<summary>Скріншоти</summary>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen1.jpg" width="100%">
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen2.jpg" width="100%">
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen3.jpg" width="100%">
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen4.jpg" width="100%">
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen5.jpg" width="100%">
+</p>
+
 </details>

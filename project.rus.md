@@ -12,13 +12,15 @@
 
 **Episode Zero DELUXE REMAKE** — переосмысление Episode Zero с обновлённым сюжетом, геймплейной и графической составляющей.
 
+> [!NOTE]
+> Мод локализирован на три языка: English, Українська, Русский
+
 <details>
 <summary>Основные изменения</summary>
 
 - Полностью переосмысленная основная сюжетная линия
 - Переработанная локация «Кордон», наполненная дополнительным контентом
 - Обновлённые игровые механики и графическая составляющая
-- Локализация на трёх языках: English, Українська, Русский
 - Небольшая порция троллинга (что бы это ни значило)
 
 </details>
@@ -36,7 +38,7 @@
 <details>
 <summary>Установка и запуск</summary>
 
-1. В OGSR Store откройте карточку **SFZ Project** и нажмите **Скачать**.
+1. В OGSR Store откройте карточку **SFZ Project E0 Deluxe Remake** и нажмите **Скачать**.
 2. Выберите отдельную папку для новой установки.
 3. Когда загрузка завершится, нажмите **Играть**.
 
@@ -45,15 +47,18 @@
 <details>
 <summary>Cкриншоты</summary>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/ss_sanya_2025-05-01_12-25-05-(l01_escape).png" width="100%" style="max-width: 760px;">
+  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen1.jpg" width="100%">
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/ss_sanya_2025-05-01_12-28-42-(l01_escape).png" width="100%" style="max-width: 760px;">
+  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen2.jpg" width="100%">
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/ss_sanya_2025-04-29_13-42-43-(l01_escape).png" width="100%" style="max-width: 760px;">
+  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen3.jpg" width="100%">
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/ss_sanya_2025-04-07_18-27-57-(l01_escape).png" width="100%" style="max-width: 760px;">
+  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen4.jpg" width="100%">
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen5.jpg" width="100%">
 </p>
 </details>

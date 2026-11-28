@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/sfz_logo.png" alt="Обложка SFZ Project Episode Zero" style="width: 100%; max-width: 760px;"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/sfz_logo.png" alt="SFZ Project Episode Zero Cover" style="width: 100%; max-width: 760px;"></p>
 
 ::: buttons
 [Discord](https://discord.gg/gJsqHKKSnQ)
@@ -7,53 +7,60 @@
 
 ---
 
-<span style="color: #f0a25b;">**Команда**</span> · SFZ team
-<span style="color: #f0a25b;">**Дата выхода**</span> · 15 мая 2025 года
+<span style="color: #f0a25b;">**Team**</span> � SFZ team  
+<span style="color: #f0a25b;">**Release date**</span> � May 15, 2025
 
-**Episode Zero DELUXE REMAKE** — переосмысление Episode Zero с обновлённым сюжетом, геймплейной и графической составляющей.
+**Episode Zero DELUXE REMAKE** � a reimagining of Episode Zero featuring an updated storyline, gameplay mechanics, and visuals.
+
+> [!NOTE]
+> The mod is available in three languages: English, Ukrainian, and Russian.
 
 <details>
-<summary>Основные изменения</summary>
+<summary>Key Features</summary>
 
-- Полностью переосмысленная основная сюжетная линия
-- Переработанная локация «Кордон», наполненная дополнительным контентом
-- Обновлённые игровые механики и графическая составляющая
-- Локализация на трёх языках: English, Українська, Русский
-- Небольшая порция троллинга (что бы это ни значило)
+- Completely reimagined main storyline
+- Redesigned Cordon location, filled with additional content
+- Updated gameplay mechanics and visuals
+- A little bit of trolling (whatever that means)
 
 </details>
 
 <details>
-<summary>Советы по прохождению</summary>
+<summary>Gameplay Tips</summary>
 
-- Осмотрите каждый закоулок - локация полна секретов
-- Выполните все достижения, чтобы открыть расширенную концовку
-- Нет нужды хранить прочитанные записки - освобождайте место в инвентаре
-- Если не знаете куда идти и что делать - перечитайте заметки в КПК или посмотрите метки на карте
-
-</details>
-
-<details>
-<summary>Установка и запуск</summary>
-
-1. В OGSR Store откройте карточку **SFZ Project** и нажмите **Скачать**.
-2. Выберите отдельную папку для новой установки.
-3. Когда загрузка завершится, нажмите **Играть**.
+- Explore every corner � the location is full of secrets
+- Complete all achievements to unlock the extended ending
+- There's no need to keep notes you've already read � free up some inventory space
+- If you're unsure where to go or what to do, check your PDA notes or look for markers on the map
 
 </details>
 
 <details>
-<summary>Cкриншоты</summary>
+<summary>Installation and Launch</summary>
+
+1. Open the **SFZ Project E0 Deluxe Remake** page in OGSR Store and click **Download**.
+2. Choose a separate folder for the new installation.
+3. Once the download is complete, click **Play**.
+
+</details>
+
+<details>
+<summary>Screenshots</summary>
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/ss_sanya_2025-05-01_12-25-05-(l01_escape).png" width="100%" style="max-width: 760px;">
+  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen1.jpg" width="100%">
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/ss_sanya_2025-05-01_12-28-42-(l01_escape).png" width="100%" style="max-width: 760px;">
+  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen2.jpg" width="100%">
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/ss_sanya_2025-04-29_13-42-43-(l01_escape).png" width="100%" style="max-width: 760px;">
+  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen3.jpg" width="100%">
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/ss_sanya_2025-04-07_18-27-57-(l01_escape).png" width="100%" style="max-width: 760px;">
+  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen4.jpg" width="100%">
 </p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen5.jpg" width="100%">
+</p>
+
 </details>
