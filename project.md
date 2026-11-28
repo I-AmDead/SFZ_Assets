@@ -1,7 +1,5 @@
 ::: hero
 image=https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/SFZ.png
-title=SFZ PROJECT
-caption=EPISODE ZERO DELUXE REMAKE
 :::
 
 p=.
