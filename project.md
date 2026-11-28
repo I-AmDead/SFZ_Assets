@@ -1,5 +1,5 @@
 ::: hero
-image=https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/SFZ.png
+![Title](https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/SFZ.png)
 :::
 
 p=.
