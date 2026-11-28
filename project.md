@@ -1,6 +1,6 @@
 # SFZ Project Episode Zero DELUXE REMAKE
 
-![SFZ Project Episode Zero](https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/SFZ.png)
+<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/SFZ.png" alt="SFZ Project Episode Zero"></p>
 
 ---
 
@@ -12,3 +12,5 @@
 
 - Обновлённая версия Episode Zero в формате Deluxe Remake.
 - Проект работает на OGSR engine.
+
+---
