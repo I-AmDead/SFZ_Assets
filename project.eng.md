@@ -7,10 +7,10 @@
 
 ---
 
-<span style="color: #f0a25b;">**Team**</span> · SFZ team  
-<span style="color: #f0a25b;">**Release date**</span> · May 15, 2025
+<span style="color: #f0a25b;">**Team**</span> Â· SFZ team  
+<span style="color: #f0a25b;">**Release date**</span> Â· May 15, 2025
 
-**Episode Zero DELUXE REMAKE** — a reimagining of Episode Zero featuring an updated storyline, gameplay mechanics, and visuals.
+**Episode Zero DELUXE REMAKE** â€” a reimagining of Episode Zero featuring an updated storyline, gameplay mechanics, and visuals.
 
 > [!NOTE]
 > The mod is available in three languages: English, Ukrainian, and Russian.
@@ -28,9 +28,9 @@
 <details>
 <summary>Gameplay Tips</summary>
 
-- Explore every corner — the location is full of secrets
+- Explore every corner â€” the location is full of secrets
 - Complete all achievements to unlock the extended ending
-- There's no need to keep notes you've already read — free up some inventory space
+- There's no need to keep notes you've already read â€” free up some inventory space
 - If you're unsure where to go or what to do, check your PDA notes or look for markers on the map
 
 </details>
