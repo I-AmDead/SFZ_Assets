@@ -1,0 +1,19 @@
+{
+  "imageUrl": "https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/SFZ.png",
+  "screenshots": [
+  ],
+  "locales": {
+    "en": {
+      "name": "SFZ Project\n Episode Zero\n DELUXE REMAKE",
+      "description": "Сюжетная модификация для игры Тень Чернобыля от команды SFZ team, представляющая собой масштабное переосмысление одноименного мода 2020 года."
+    },
+    "ru": {
+      "name": "SFZ Project\n Episode Zero\n DELUXE REMAKE",
+      "description": "Сюжетная модификация для игры Тень Чернобыля от команды SFZ team, представляющая собой масштабное переосмысление одноименного мода 2020 года."
+    },
+    "uk": {
+      "name": "SFZ Project\n Episode Zero\n DELUXE REMAKE",
+      "description": "Сюжетная модификация для игры Тень Чернобыля от команды SFZ team, представляющая собой масштабное переосмысление одноименного мода 2020 года."
+    }
+  }
+}
