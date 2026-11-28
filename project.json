@@ -4,16 +4,16 @@
   ],
   "locales": {
     "en": {
-      "name": "SFZ Project",
-      "description": "Сюжетная модификация для игры Тень Чернобыля от команды SFZ team, представляющая собой масштабное переосмысление одноименного мода 2020 года."
+      "name": "SFZ Project E0 Deluxe Remake",
+      "description": "A story-driven mod for the game «Shadow of Chernobyl» by the SFZ team, representing a large-scale reimagining of the 2020 «Episode Zero»."
     },
     "ru": {
-      "name": "SFZ Project",
-      "description": "Сюжетная модификация для игры Тень Чернобыля от команды SFZ team, представляющая собой масштабное переосмысление одноименного мода 2020 года."
+      "name": "SFZ Project E0 Deluxe Remake",
+      "description": "Сюжетная модификация для игры «Тень Чернобыля» от команды SFZ team, представляющая собой масштабное переосмысление Episode Zero 2020 года."
     },
     "uk": {
-      "name": "SFZ Project",
-      "description": "Сюжетная модификация для игры Тень Чернобыля от команды SFZ team, представляющая собой масштабное переосмысление одноименного мода 2020 года."
+      "name": "SFZ Project E0 Deluxe Remake",
+      "description": "Сюжетна модифікація для гри «Тінь Чорнобиля» від команди SFZ team, яка є масштабним переосмисленням Episode Zero 2020 року."
     }
   }
 }

@@ -1,52 +1,55 @@
 SFZ Project Episode Zero DELUXE REMAKE {.text-center}
 
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/SFZ.png" alt="Обложка SFZ Project Episode Zero" style="width: 100%; max-width: 760px;"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/sfz_logo.png" alt="Обложка SFZ Project Episode Zero" style="width: 100%; max-width: 760px;"></p>
 
 ::: buttons
 [Discord](https://discord.gg/gJsqHKKSnQ)
+[YouTube](https://www.youtube.com/@exDeMODER)
 :::
 
 ---
 
-<span style="color: #f0a25b;">**Команда**</span> · SFZ team  
-<span style="color: #f0a25b;">**Платформа**</span> · OGSR Engine  
+<span style="color: #f0a25b;">**Команда**</span> · SFZ team
 <span style="color: #f0a25b;">**Дата выхода**</span> · 15 мая 2025 года
 
-**Episode Zero DELUXE REMAKE** — переосмысление Episode Zero с обновлённым сюжетом. На переработанном Кордоне появились побочные задания и секреты для тех, кто любит исследовать локацию.
-
-> [!TIP]
-> Модификация самостоятельная. Для установки отдельная копия оригинальной игры не нужна.
+**Episode Zero DELUXE REMAKE** — переосмысление Episode Zero с обновлённым сюжетом, геймплейной и графической составляющей.
 
 <details>
-<summary>Что изменилось</summary>
-
-- Переработаны основной сюжет, Кордон и наполнение локации.
-- Обновлены геймплей и графика.
-- Доступны русский, украинский и английский языки.
-
-</details>
-
-<details>
-<summary>Установка и запуск</summary>
-
-1. В OGSR Store откройте карточку **SFZ Project** и нажмите **Скачать**.
-2. Выберите отдельную папку для новой установки.
-3. Когда загрузка завершится, нажмите **Играть**.
-
-</details>
-
-<details>
-<summary>Ссылки на скачивание</summary>
-
-- **OGSR Store** — кнопка **Скачать** внизу карточки.
-
+<summary>Основные изменения</summary>
+- Полностью переосмысленная основная история
+- Наполненная сайд-контентом и переработанная локация "Кордон"
+- Обновленные геймплейная и графическая составляющие
+- Мод доступен на трёх языках: english, українська, русский
+- Небольшое количество троллинга, чтобы это не значило
 </details>
 
 <details>
 <summary>Советы по прохождению</summary>
+- Осмотрите каждый закоулок - локация полна секретов
+- Выполните все достижения, чтобы открыть расширенную концовку
+- Нет нужды хранить прочитанные записки - освобождайте место в инвентаре
+- Если не знаете куда идти и что делать - перечитайте заметки в КПК или посмотрите метки на карте
+</details>
 
-- Заглядывайте в боковые проходы и заброшенные места: на Кордоне есть секреты.
-- Если потеряли цель, сверяйтесь с КПК и отметками на карте.
-- Выполнение всех достижений открывает расширенную концовку.
+<details>
+<summary>Установка и запуск</summary>
+1. В OGSR Store откройте карточку **SFZ Project** и нажмите **Скачать**.
+2. Выберите отдельную папку для новой установки.
+3. Когда загрузка завершится, нажмите **Играть**.
+</details>
 
+<details>
+<summary>Cкриншоты</summary>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/ss_sanya_2025-05-01_12-25-05-(l01_escape).png" width="100%" style="max-width: 760px;">
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/ss_sanya_2025-05-01_12-28-42-(l01_escape).png" width="100%" style="max-width: 760px;">
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/ss_sanya_2025-04-29_13-42-43-(l01_escape).png" width="100%" style="max-width: 760px;">
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/ss_sanya_2025-04-07_18-27-57-(l01_escape).png" width="100%" style="max-width: 760px;">
+</p>
 </details>
