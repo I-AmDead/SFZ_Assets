@@ -11,11 +11,11 @@ SFZ
 :::
 
 ::: screenshots
-![Скріншот 1](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen1.png)
-![Скріншот 2](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen2.png)
-![Скріншот 3](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen3.png)
-![Скріншот 4](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen4.png)
-![Скріншот 5](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen5.png)
+![Скріншот 1](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen1.jpg)
+![Скріншот 2](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen2.jpg)
+![Скріншот 3](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen3.jpg)
+![Скріншот 4](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen4.jpg)
+![Скріншот 5](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen5.jpg)
 :::
 
 ::: buttons
