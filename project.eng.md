@@ -1,11 +1,27 @@
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/sfz_logo.png" alt="SFZ Project Episode Zero Cover" style="width: 100%; max-width: 760px;"></p>
+::: project-name
+SFZ
+:::
+
+::: card-image
+![Card](https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/SFZ.png)
+:::
+
+::: cover
+![Cover](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/sfz_logo.png)
+:::
+
+::: screenshots
+![Screenshot 1](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen1.png)
+![Screenshot 2](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen2.png)
+![Screenshot 3](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen3.png)
+![Screenshot 4](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen4.png)
+![Screenshot 5](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen5.png)
+:::
 
 ::: buttons
 [Discord](https://discord.gg/gJsqHKKSnQ)
 [YouTube](https://www.youtube.com/@exDeMODER)
 :::
-
----
 
 <span style="color: #f0a25b;">**Team**</span> · SFZ team  
 <span style="color: #f0a25b;">**Release date**</span> · May 15, 2025
@@ -41,26 +57,5 @@
 1. Open the **SFZ Project E0 Deluxe Remake** page in OGSR Store and click **Download**.
 2. Choose a separate folder for the new installation.
 3. Once the download is complete, click **Play**.
-
-</details>
-
-<details>
-<summary>Screenshots</summary>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen1.jpg" width="100%">
-</p>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen2.jpg" width="100%">
-</p>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen3.jpg" width="100%">
-</p>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen4.jpg" width="100%">
-</p>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen5.jpg" width="100%">
-</p>
 
 </details>

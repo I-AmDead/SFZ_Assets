@@ -1,66 +1,61 @@
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/sfz_logo.png" alt="SFZ Project Episode Zero Cover" style="width: 100%; max-width: 760px;"></p>
+::: project-name
+SFZ
+:::
+
+::: card-image
+![Карточка](https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/SFZ.png)
+:::
+
+::: cover
+![Обложка](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/sfz_logo.png)
+:::
+
+::: screenshots
+![Скриншот 1](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen1.png)
+![Скриншот 2](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen2.png)
+![Скриншот 3](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen3.png)
+![Скриншот 4](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen4.png)
+![Скриншот 5](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen5.png)
+:::
 
 ::: buttons
 [Discord](https://discord.gg/gJsqHKKSnQ)
 [YouTube](https://www.youtube.com/@exDeMODER)
 :::
 
----
+<span style="color: #f0a25b;">**Команда**</span> · SFZ team
+<span style="color: #f0a25b;">**Дата выхода**</span> · 15 мая 2025 года
 
-<span style="color: #f0a25b;">**Team**</span> � SFZ team  
-<span style="color: #f0a25b;">**Release date**</span> � May 15, 2025
-
-**Episode Zero DELUXE REMAKE** � a reimagining of Episode Zero featuring an updated storyline, gameplay mechanics, and visuals.
+**Episode Zero DELUXE REMAKE** — переосмысление Episode Zero с обновлённым сюжетом, геймплейной и графической составляющей.
 
 > [!NOTE]
-> The mod is available in three languages: English, Ukrainian, and Russian.
+> Мод локализирован на три языка: English, Українська, Русский
 
 <details>
-<summary>Key Features</summary>
+<summary>Основные изменения</summary>
 
-- Completely reimagined main storyline
-- Redesigned Cordon location, filled with additional content
-- Updated gameplay mechanics and visuals
-- A little bit of trolling (whatever that means)
+- Полностью переосмысленная основная сюжетная линия
+- Переработанная локация «Кордон», наполненная дополнительным контентом
+- Обновлённые игровые механики и графическая составляющая
+- Небольшая порция троллинга (что бы это ни значило)
 
 </details>
 
 <details>
-<summary>Gameplay Tips</summary>
+<summary>Советы по прохождению</summary>
 
-- Explore every corner � the location is full of secrets
-- Complete all achievements to unlock the extended ending
-- There's no need to keep notes you've already read � free up some inventory space
-- If you're unsure where to go or what to do, check your PDA notes or look for markers on the map
-
-</details>
-
-<details>
-<summary>Installation and Launch</summary>
-
-1. Open the **SFZ Project E0 Deluxe Remake** page in OGSR Store and click **Download**.
-2. Choose a separate folder for the new installation.
-3. Once the download is complete, click **Play**.
+- Осмотрите каждый закоулок - локация полна секретов
+- Выполните все достижения, чтобы открыть расширенную концовку
+- Нет нужды хранить прочитанные записки - освобождайте место в инвентаре
+- Если не знаете куда идти и что делать - перечитайте заметки в КПК или посмотрите метки на карте
 
 </details>
 
 <details>
-<summary>Screenshots</summary>
+<summary>Установка и запуск</summary>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen1.jpg" width="100%">
-</p>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen2.jpg" width="100%">
-</p>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen3.jpg" width="100%">
-</p>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen4.jpg" width="100%">
-</p>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen5.jpg" width="100%">
-</p>
+1. В OGSR Store откройте карточку **SFZ Project E0 Deluxe Remake** и нажмите **Скачать**.
+2. Выберите отдельную папку для новой установки.
+3. Когда загрузка завершится, нажмите **Играть**.
 
 </details>
