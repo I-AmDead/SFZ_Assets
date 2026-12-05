@@ -1,21 +1,21 @@
 ::: project-name
-SFZ
+SFZ Project E0 Deluxe Remake
 :::
 
 ::: card-image
-![РљР°СЂС‚РѕС‡РєР°](https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/SFZ.png)
+![Карточка](https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/SFZ.png)
 :::
 
 ::: cover
-![РћР±Р»РѕР¶РєР°](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/sfz_logo.png)
+![Обложка](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/sfz_logo.png)
 :::
 
 ::: screenshots
-![РЎРєСЂРёРЅС€РѕС‚ 1](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen1.jpg)
-![РЎРєСЂРёРЅС€РѕС‚ 2](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen2.jpg)
-![РЎРєСЂРёРЅС€РѕС‚ 3](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen3.jpg)
-![РЎРєСЂРёРЅС€РѕС‚ 4](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen4.jpg)
-![РЎРєСЂРёРЅС€РѕС‚ 5](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen5.jpg)
+![Скриншот 1](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen1.jpg)
+![Скриншот 2](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen2.jpg)
+![Скриншот 3](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen3.jpg)
+![Скриншот 4](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen4.jpg)
+![Скриншот 5](https://raw.githubusercontent.com/I-AmDead/SFZ_Assets/refs/heads/main/content/screen5.jpg)
 :::
 
 ::: buttons
@@ -23,39 +23,39 @@ SFZ
 [YouTube](https://www.youtube.com/@exDeMODER)
 :::
 
-<span style="color: #f0a25b;">**РљРѕРјР°РЅРґР°**</span> В· SFZ team
-<span style="color: #f0a25b;">**Р”Р°С‚Р° РІС‹С…РѕРґР°**</span> В· 15 РјР°СЏ 2025 РіРѕРґР°
+<span style="color: #f0a25b;">**Команда**</span> · SFZ team
+<span style="color: #f0a25b;">**Дата выхода**</span> · 15 мая 2025 года
 
-**Episode Zero DELUXE REMAKE** вЂ” РїРµСЂРµРѕСЃРјС‹СЃР»РµРЅРёРµ Episode Zero СЃ РѕР±РЅРѕРІР»С‘РЅРЅС‹Рј СЃСЋР¶РµС‚РѕРј, РіРµР№РјРїР»РµР№РЅРѕР№ Рё РіСЂР°С„РёС‡РµСЃРєРѕР№ СЃРѕСЃС‚Р°РІР»СЏСЋС‰РµР№.
+**Episode Zero DELUXE REMAKE** — переосмысление Episode Zero с обновлённым сюжетом, геймплейной и графической составляющей.
 
 > [!NOTE]
-> РњРѕРґ Р»РѕРєР°Р»РёР·РёСЂРѕРІР°РЅ РЅР° С‚СЂРё СЏР·С‹РєР°: English, РЈРєСЂР°С—РЅСЃСЊРєР°, Р СѓСЃСЃРєРёР№
+> Мод локализирован на три языка: English, Українська, Русский
 
 <details>
-<summary>РћСЃРЅРѕРІРЅС‹Рµ РёР·РјРµРЅРµРЅРёСЏ</summary>
+<summary>Основные изменения</summary>
 
-- РџРѕР»РЅРѕСЃС‚СЊСЋ РїРµСЂРµРѕСЃРјС‹СЃР»РµРЅРЅР°СЏ РѕСЃРЅРѕРІРЅР°СЏ СЃСЋР¶РµС‚РЅР°СЏ Р»РёРЅРёСЏ
-- РџРµСЂРµСЂР°Р±РѕС‚Р°РЅРЅР°СЏ Р»РѕРєР°С†РёСЏ В«РљРѕСЂРґРѕРЅВ», РЅР°РїРѕР»РЅРµРЅРЅР°СЏ РґРѕРїРѕР»РЅРёС‚РµР»СЊРЅС‹Рј РєРѕРЅС‚РµРЅС‚РѕРј
-- РћР±РЅРѕРІР»С‘РЅРЅС‹Рµ РёРіСЂРѕРІС‹Рµ РјРµС…Р°РЅРёРєРё Рё РіСЂР°С„РёС‡РµСЃРєР°СЏ СЃРѕСЃС‚Р°РІР»СЏСЋС‰Р°СЏ
-- РќРµР±РѕР»СЊС€Р°СЏ РїРѕСЂС†РёСЏ С‚СЂРѕР»Р»РёРЅРіР° (С‡С‚Рѕ Р±С‹ СЌС‚Рѕ РЅРё Р·РЅР°С‡РёР»Рѕ)
+- Полностью переосмысленная основная сюжетная линия
+- Переработанная локация «Кордон», наполненная дополнительным контентом
+- Обновлённые игровые механики и графическая составляющая
+- Небольшая порция троллинга (что бы это ни значило)
 
 </details>
 
 <details>
-<summary>РЎРѕРІРµС‚С‹ РїРѕ РїСЂРѕС…РѕР¶РґРµРЅРёСЋ</summary>
+<summary>Советы по прохождению</summary>
 
-- РћСЃРјРѕС‚СЂРёС‚Рµ РєР°Р¶РґС‹Р№ Р·Р°РєРѕСѓР»РѕРє - Р»РѕРєР°С†РёСЏ РїРѕР»РЅР° СЃРµРєСЂРµС‚РѕРІ
-- Р’С‹РїРѕР»РЅРёС‚Рµ РІСЃРµ РґРѕСЃС‚РёР¶РµРЅРёСЏ, С‡С‚РѕР±С‹ РѕС‚РєСЂС‹С‚СЊ СЂР°СЃС€РёСЂРµРЅРЅСѓСЋ РєРѕРЅС†РѕРІРєСѓ
-- РќРµС‚ РЅСѓР¶РґС‹ С…СЂР°РЅРёС‚СЊ РїСЂРѕС‡РёС‚Р°РЅРЅС‹Рµ Р·Р°РїРёСЃРєРё - РѕСЃРІРѕР±РѕР¶РґР°Р№С‚Рµ РјРµСЃС‚Рѕ РІ РёРЅРІРµРЅС‚Р°СЂРµ
-- Р•СЃР»Рё РЅРµ Р·РЅР°РµС‚Рµ РєСѓРґР° РёРґС‚Рё Рё С‡С‚Рѕ РґРµР»Р°С‚СЊ - РїРµСЂРµС‡РёС‚Р°Р№С‚Рµ Р·Р°РјРµС‚РєРё РІ РљРџРљ РёР»Рё РїРѕСЃРјРѕС‚СЂРёС‚Рµ РјРµС‚РєРё РЅР° РєР°СЂС‚Рµ
+- Осмотрите каждый закоулок - локация полна секретов
+- Выполните все достижения, чтобы открыть расширенную концовку
+- Нет нужды хранить прочитанные записки - освобождайте место в инвентаре
+- Если не знаете куда идти и что делать - перечитайте заметки в КПК или посмотрите метки на карте
 
 </details>
 
 <details>
-<summary>РЈСЃС‚Р°РЅРѕРІРєР° Рё Р·Р°РїСѓСЃРє</summary>
+<summary>Установка и запуск</summary>
 
-1. Р’ OGSR Store РѕС‚РєСЂРѕР№С‚Рµ РєР°СЂС‚РѕС‡РєСѓ **SFZ Project E0 Deluxe Remake** Рё РЅР°Р¶РјРёС‚Рµ **РЎРєР°С‡Р°С‚СЊ**.
-2. Р’С‹Р±РµСЂРёС‚Рµ РѕС‚РґРµР»СЊРЅСѓСЋ РїР°РїРєСѓ РґР»СЏ РЅРѕРІРѕР№ СѓСЃС‚Р°РЅРѕРІРєРё.
-3. РљРѕРіРґР° Р·Р°РіСЂСѓР·РєР° Р·Р°РІРµСЂС€РёС‚СЃСЏ, РЅР°Р¶РјРёС‚Рµ **РРіСЂР°С‚СЊ**.
+1. В OGSR Store откройте карточку **SFZ Project E0 Deluxe Remake** и нажмите **Скачать**.
+2. Выберите отдельную папку для новой установки.
+3. Когда загрузка завершится, нажмите **Играть**.
 
 </details>

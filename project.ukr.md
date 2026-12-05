@@ -1,5 +1,5 @@
 ::: project-name
-SFZ
+SFZ Project E0 Deluxe Remake
 :::
 
 ::: card-image
